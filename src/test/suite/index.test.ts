@@ -68,6 +68,16 @@ suite('EditorConfig extension', function () {
 			`foo${os.EOL}`,
 			'editor fails to insert final newline on save',
 		)
+
+		const savedText2 = await withSetting(
+			'insert_final_newline',
+			'true',
+		).saveText(' ')
+		assert.strictEqual(
+			savedText2,
+			` \n${os.EOL}`,
+			'editor fails to insert final newline on save if the previous line is whitespace',
+		)
 	})
 
 	test('insert_final_newline = false', async () => {

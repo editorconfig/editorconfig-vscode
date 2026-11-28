@@ -25,7 +25,7 @@ export class InsertFinalNewline extends PreSaveTransformation {
 		if (
 			shouldIgnoreSetting(editorconfigProperties.insert_final_newline) ||
 			lineCount === 0 ||
-			lastLine.isEmptyOrWhitespace
+			lastLine.text.length === 0
 		) {
 			return { edits: [] }
 		}
