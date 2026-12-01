@@ -1,6 +1,7 @@
 # defaults
 .vscode/**
 .vscode-test/**
+.vscode-test.*
 out/test/**
 src/**
 .gitignore

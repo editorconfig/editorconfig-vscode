@@ -117,17 +117,16 @@
     "@types/vscode": "~1.100.0",
     "@typescript-eslint/eslint-plugin": "^8.34.0",
     "@typescript-eslint/parser": "^8.34.0",
-    "@vscode/test-electron": "^2.5.2",
+    "@vscode/test-cli": "^0.0.15",
+    "@vscode/test-electron": "^3.1.0",
+    "@vscode/vsce": "^3.5.0",
     "eslint": "^8.57.1",
     "eslint-config-prettier": "^10.1.5",
     "eslint-config-xo": "^0.45.0",
     "eslint-plugin-prettier": "^5.4.1",
-    "glob": "^11.0.2",
-    "mocha": "^11.6.0",
     "prettier": "^3.5.3",
     "rimraf": "^6.0.1",
     "typescript": "~5.8.3",
-    "@vscode/vsce": "^3.5.0",
     "vscode-test-utils": "^1.0.0"
   },
   "scripts": {
@@ -139,7 +138,7 @@
     "pretest": "npm run lint && npm run build",
     "watch": "tsc -watch",
     "check-types": "tsc --noEmit",
-    "test": "node out/test/runTest.js",
+    "test": "vscode-test",
     "vscode:prepublish": "npm run build"
   },
   "eslintConfig": {
